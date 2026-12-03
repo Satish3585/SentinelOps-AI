@@ -1,0 +1,2 @@
+{"timestamp": "2026-12-03T04:56:13.664022+00:00", "actor": "sentinel-agent", "action": "modify_iam_policy", "resource": "simulated-instance-001", "decision": "DENY", "allowed": false, "reason": "Explicitly prohibited action"}
+{"timestamp": "2026-12-03T04:56:24.711131+00:00", "actor": "sentinel-agent", "action": "inspect_instance_metadata", "resource": "simulated-instance-001", "decision": "ALLOW", "allowed": true, "reason": "Action and resource satisfy the allowlist policy"}

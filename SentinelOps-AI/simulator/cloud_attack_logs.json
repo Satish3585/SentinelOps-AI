@@ -1,0 +1,30 @@
+[
+  {
+    "timestamp": "2026-12-02T08:14:02Z",
+    "category": "network",
+    "severity": "high",
+    "summary": "Simulated instance made repeated outbound connections to an untrusted test domain.",
+    "indicator": "test-c2.example"
+  },
+  {
+    "timestamp": "2026-12-02T08:15:19Z",
+    "category": "network",
+    "severity": "critical",
+    "summary": "Outbound traffic volume exceeded the simulated baseline.",
+    "indicator": "203.0.113.44"
+  },
+  {
+    "timestamp": "2026-12-02T08:17:41Z",
+    "category": "iam",
+    "severity": "high",
+    "summary": "Simulated role received an unexpected policy-change request.",
+    "indicator": "role/simulated-app"
+  },
+  {
+    "timestamp": "2026-12-02T08:19:10Z",
+    "category": "iam",
+    "severity": "critical",
+    "summary": "A test access-key creation event was detected in the simulated audit stream.",
+    "indicator": "key/TEST-ONLY"
+  }
+]
